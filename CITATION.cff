@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these AES-GCM GHASH / POLYVAL / GF(2^64) Boolean circuits, please cite this release."
+title: "AES-GCM GHASH (GF(2^128)), RFC 8452 POLYVAL, and GF(2^64) Zero-NOT Boolean Circuits at AD=1 (10 Circuits: 744-AND GHASH & POLYVAL, 360-AND GF(2^64), 7,440-AND AD=10 Inversion)"
+version: "1.0.0"
+date-released: "2026-12-12"
+authors:
+  - name: "VerifyHash"
+license: "MIT"
+repository-code: "https://github.com/verifyhash/aes-gcm-ghash-gf2128-boolean-circuits"
